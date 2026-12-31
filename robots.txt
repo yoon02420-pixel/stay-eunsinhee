@@ -1,0 +1,42 @@
+# 스테이 은신희 (Stay Eunsinhee) 공식 안내 사이트
+# 모든 검색엔진과 AI 검색 봇의 열람을 허용합니다.
+
+User-agent: *
+Allow: /
+
+# 주요 검색엔진
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI 검색 및 크롤러 봇
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://yoon02420-pixel.github.io/stay-eunsinhee/sitemap.xml

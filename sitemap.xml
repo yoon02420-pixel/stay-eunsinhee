@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  스테이 은신희 공식 안내 사이트 사이트맵
+  공식 배포 주소: https://yoon02420-pixel.github.io/stay-eunsinhee/
+  (보유 도메인을 다시 연결하면 그 도메인 주소로 교체)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yoon02420-pixel.github.io/stay-eunsinhee/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yoon02420-pixel.github.io/stay-eunsinhee/images/hero-hanok-taesanmok.jpg</image:loc>
+      <image:title>스테이 은신희 외관과 태산목</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoon02420-pixel.github.io/stay-eunsinhee/images/jacuzzi-living.jpg</image:loc>
+      <image:title>스테이 은신희 실내 자쿠지</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoon02420-pixel.github.io/stay-eunsinhee/images/courtyard-dusk.jpg</image:loc>
+      <image:title>스테이 은신희 마당과 태산목</image:title>
+    </image:image>
+  </url>
+</urlset>
